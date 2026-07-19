@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dicestats-cli"
+version = "0.1.0"
+description = "Seeded dice roll simulator with an ASCII histogram"
+authors = [{ name = "Cole Mercer" }]
+requires-python = ">=3.10"
+
+[project.scripts]
+dicestats = "dicestats.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
